@@ -1,4 +1,4 @@
-Create default SSH key for new Raspberry Pi:
+Create default SSH key on new Raspberry Pi:
 
     $ ssh-keygen
 
