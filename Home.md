@@ -2,5 +2,5 @@
 
 [Prepare SD Card](Prepare-SD-Card),
 [Create SSH Keys](Create-SSH-Keys),
-[Copy Public Key](Copy-Public-Key)
+[Copy Public Key](Copy-Public-Key),
 [Upgrade Installed Packages](Upgrade-Installed-Packages)
