@@ -5,4 +5,4 @@ Replace ```raspberrypi``` in the following files with the new host name:
 
 Alternatively the following tool can be used:
 
-    $ raspi-config
+    $ sudo raspi-config
