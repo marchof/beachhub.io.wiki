@@ -1,1 +1,5 @@
-# Raspberry Pi Tasks
+## Setup Tasks
+
+[Prepare SD Card](Prepare-SD-Card),
+[Create SSH Keys](Create-SSH-Keys),
+[Copy Public Key](Copy-Public-Key)
