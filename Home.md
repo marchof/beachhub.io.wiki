@@ -1,8 +1,8 @@
 ## Setup Tasks
 
-[Prepare SD Card](Prepare-SD-Card),
-[Create SSH Keys](Create-SSH-Keys),
-[Set Host Name](Set-Host-Name),
-[Copy Public Key](Copy-Public-Key),
-[Disable Password Login](Disable-Password-Login),
-[Upgrade Installed Packages](Upgrade-Installed-Packages)
+* [Prepare SD Card](Prepare-SD-Card)
+* [Create SSH Keys](Create-SSH-Keys)
+* [Set Host Name](Set-Host-Name)
+* [Copy Public Key](Copy-Public-Key)
+* [Disable Password Login](Disable-Password-Login)
+* [Upgrade Installed Packages](Upgrade-Installed-Packages)
