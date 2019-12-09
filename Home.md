@@ -6,3 +6,7 @@
 * [Copy Public Key](Copy-Public-Key)
 * [Disable Password Login](Disable-Password-Login)
 * [Upgrade Installed Packages](Upgrade-Installed-Packages)
+
+## Maintenance Tasks
+
+* [CPU Temperature](CPU-Temperature)
