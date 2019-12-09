@@ -4,4 +4,4 @@
 
 2. Restart the ```ssh``` deamon:
 
-       sudo service ssh restart
+       $ sudo service ssh restart
