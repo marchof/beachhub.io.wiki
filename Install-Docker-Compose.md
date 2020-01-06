@@ -1,7 +1,7 @@
 Install dependencies:
 
-    $ sudo apt install -y python python-pip libffi-dev
+    $ sudo apt-get install -y python3 python3-pip
 
 Install `docker-compose`:
 
-    $ sudo pip install docker-compose
+    $ sudo pip3 install docker-compose
