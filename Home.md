@@ -7,6 +7,7 @@
 * [Disable Password Login](Disable-Password-Login)
 * [Upgrade Installed Packages](Upgrade-Installed-Packages)
 * [Install Docker](Install-Docker)
+* [Install Docker Compose](Install-Docker-Compose)
 
 ## Maintenance Tasks
 
