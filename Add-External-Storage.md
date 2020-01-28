@@ -10,4 +10,6 @@ Locate the device with the command `lsblk`:
     ├─mmcblk0p1 /boot      boot         256M F661-303B
     └─mmcblk0p2 /          rootfs     118.8G 8d008fde-f12a-47f7-8519-197ea707d3d4
 
-In this example we work with the not yet mounted device `sda/sda1`.
+In this example we work with the not yet mounted device `sda1` and create a `ext4` filesystem on this device:
+
+    $ sudo mkfs.ext4 /dev/sda1
