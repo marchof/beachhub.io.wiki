@@ -8,6 +8,7 @@
 * [Upgrade Installed Packages](Upgrade-Installed-Packages)
 * [Install Docker](Install-Docker)
 * [Install Docker Compose](Install-Docker-Compose)
+* [Add External Storage](Add-External-Storage)
 
 ## Maintenance Tasks
 
