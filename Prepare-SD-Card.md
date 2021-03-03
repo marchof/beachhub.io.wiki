@@ -1,4 +1,4 @@
-1. Download latest [Raspbian image](https://www.raspberrypi.org/downloads/raspbian/).
+1. Download latest [Raspbian image](https://www.raspberrypi.org/software/).
 
 1. Prepare SD card for example using [https://github.com/balena-io/etcher](Etcher) on OSX.
 
