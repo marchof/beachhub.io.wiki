@@ -1,4 +1,4 @@
-To automatically make the Rasperry Pi join a WIFI network add the following file to the boot partition:
+To automatically make the Rasperry Pi join a WIFI network add a file `wpa_supplicant.conf` to the `boot` partition of your SD Card:
 
     country=CH                   # 2-letter ISO country code
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
@@ -8,3 +8,5 @@ To automatically make the Rasperry Pi join a WIFI network add the following file
         psk="yourwifipasswort"   # add your network password here 
         key_mgmt=WPA-PSK
     }
+
+Remark: After successful configuration the `ssh` file will be automatically removed again
