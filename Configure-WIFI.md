@@ -9,4 +9,4 @@ To automatically make the Rasperry Pi join a WIFI network add a file `wpa_suppli
         key_mgmt=WPA-PSK
     }
 
-Remark: After successful configuration the `ssh` file will be automatically removed again
+Remark: After successful configuration the file will be automatically removed again
