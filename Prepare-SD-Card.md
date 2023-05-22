@@ -7,7 +7,7 @@
 
 # Enable SSH Access
 
-Create empty file named `ssh` in root folder of the `boot` partition if the SD card to enable ssh login:
+Create empty file named `ssh` in root folder of the `bootfs` partition if the SD card to enable ssh login:
 
     $ touch /Volumes/boot/ssh
 
