@@ -15,7 +15,7 @@ Remark: After successful configuration the `ssh` file will be automatically remo
 
 # Create User
 
-Since Raspbian Bullseye release of 2022-04-04 for security reasons there is no default user `pi` with default password `raspberry` any more. The user and its initial password has to be created by placing a file `userconf` in the `boot` partition of the SD card:
+Since Raspbian Bullseye release of 2022-04-04 for security reasons there is no default user `pi` with default password `raspberry` any more. The user and its initial password has to be created by placing a file `userconf` in the `bootfs` partition of the SD card:
 
     <userid>:<hashedpassword>
 
