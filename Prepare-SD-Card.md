@@ -9,7 +9,7 @@
 
 Create empty file named `ssh` in root folder of the `bootfs` partition if the SD card to enable ssh login:
 
-    $ touch /Volumes/boot/ssh
+    $ touch /Volumes/bootfs/ssh
 
 Remark: After successful configuration the `ssh` file will be automatically removed again
 
